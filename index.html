@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Gestor de Tareas</h1>
+
+  <div id="mensaje"></div>
+
+  <section id="formulario">
+    <h2>Agregar Nueva Tarea</h2>
+    <form id="tareaForm">
+
+      <label for="titulo">Título:</label>
+      <input type="text" id="titulo" placeholder="Escribe una tarea..." required>
+
+      <label class="check-label">
+        ¿Completada?
+        <input type="checkbox" id="completada" class="check-input">
+      </label>
+
+      <button type="submit">Agregar Tarea</button>
+    </form>
+  </section>
+
+  <section id="lista">
+    <h2>Lista de Tareas</h2>
+    <p id="cargando">Cargando tareas...</p>
+    <ul id="tareas"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

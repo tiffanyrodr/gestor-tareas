@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f4f4f4;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+#formulario, #lista {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+input[type="text"], button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* Alinear texto + checkbox */
+.check-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Evitar que el checkbox tenga width 100% */
+.check-input {
+  width: auto;
+  transform: scale(1.2);
+}
+
+/* Quitar puntos de lista */
+#tareas {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Estilo de cada tarea */
+#tareas li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.estado-completada {
+  color: green;
+  font-weight: bold;
+}
+
+.estado-pendiente {
+  color: #8a2be2;
+  font-weight: bold;
+}
+
+
